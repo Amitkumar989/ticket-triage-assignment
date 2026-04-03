@@ -1,0 +1,16 @@
+{
+  "categories": {
+    "Billing": ["invoice", "charge", "payment", "refund", "subscription", "receipt", "overcharged", "billing", "plan", "cost"],
+    "Technical": ["bug", "error", "crash", "broken", "not working", "500", "timeout", "slow", "latency", "outage", "down"],
+    "Account": ["login", "password", "locked", "access", "2fa", "signup", "account", "username", "reset", "permissions"],
+    "Feature Request": ["feature", "suggest", "would be great", "add support", "can you add", "request", "enhancement", "improvement"],
+    "Security": ["hack", "breach", "unauthorized", "suspicious", "vulnerability", "phishing", "malware", "stolen", "compromised", "attack"]
+  },
+  "urgency_keywords": ["urgent", "asap", "immediately", "critical", "down", "outage", "emergency", "now", "blocked", "broken"],
+  "priority_signals": {
+    "P0": ["outage", "data loss", "breach", "all users affected", "down", "compromised"],
+    "P1": ["not working", "crash", "broken", "urgent", "critical", "blocked"],
+    "P2": ["slow", "error", "bug", "timeout"],
+    "P3": ["suggest", "feature", "improvement", "enhancement"]
+  }
+}

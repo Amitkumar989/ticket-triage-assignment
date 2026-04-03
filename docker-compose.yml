@@ -1,0 +1,41 @@
+version: "3.8"
+
+services:
+  mongo:
+    image: mongo:7
+    container_name: ticket-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - ticket-network
+
+  backend:
+    build: ./backend
+    container_name: ticket-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/ticketdb
+    depends_on:
+      - mongo
+    networks:
+      - ticket-network
+
+  frontend:
+    build: ./frontend
+    container_name: ticket-frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - ticket-network
+
+volumes:
+  mongo_data:
+
+networks:
+  ticket-network:
+    driver: bridge
